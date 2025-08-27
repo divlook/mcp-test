@@ -1,0 +1,40 @@
+{
+  "name": "@divlook/mcp-test",
+  "version": "0.1.0",
+  "description": "",
+  "keywords": [
+    "modelcontextprotocol",
+    "mcp"
+  ],
+  "author": {
+    "email": "uihyeon.cha@gmail.com",
+    "name": "uihyeon.cha",
+    "url": "https://github.com/divlook"
+  },
+  "homepage": "https://github.com/divlook/mcp-test",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsdown --minify",
+    "dev": "tsdown --watch"
+  },
+  "main": "./dist/main.js",
+  "files": ["dist"],
+  "exports": {
+    "import": "./dist/main.js",
+    "default": "./dist/main.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.123",
+    "prettier": "^3.6.2",
+    "tsdown": "^0.14.2",
+    "typescript": "^5.9.2"
+  }
+}

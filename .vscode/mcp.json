@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "mcp-test": {
+      "command": "node",
+      "args": ["./dist/main.js"],
+      "dev": {
+        "watch": "./dist/main.js"
+      }
+    }
+  }
+}
